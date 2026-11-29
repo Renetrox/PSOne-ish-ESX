@@ -1,4 +1,5 @@
 # PSOne-ish for EmulationStation-X
+<img width="1366" height="768" alt="psone-ish" src="https://github.com/user-attachments/assets/c9119a6d-55aa-4b60-8908-71589e571b4c" />
 
 A 16:9 adaptation of **[PSOne-ish for ES-DE](https://github.com/ShaolinSnake96/psone-ish-es-de)**, the original theme created by **[ShaolinSnake96](https://github.com/ShaolinSnake96)**. This port preserves the original visual identity and adapts the theme to [EmulationStation-X (ES-X)](https://github.com/Renetrox/EmulationStation-X) on RetroPie.
 
