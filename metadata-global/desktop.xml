@@ -1,0 +1,22 @@
+<theme><variables><systemDescription>View and run your Desktop shortcuts</systemDescription></variables><language name="ar_SA"><variables><systemDescription>عرض اختصارات سطح المكتب وتشغيلها</systemDescription>
+            </variables></language><language name="bs_BA"><variables><systemDescription>Pogledajte i pokrenite svoje prečice radne površine</systemDescription>
+            </variables></language><language name="ca_ES"><variables><systemDescription>Veure i executar les dreceres d'escriptori</systemDescription>
+            </variables></language><language name="de_DE"><variables><systemDescription>Desktop-Verknüpfungen anzeigen und ausführen</systemDescription>
+            </variables></language><language name="es_ES"><variables><systemDescription>Ver y ejecutar los accesos directos del Escritorio</systemDescription>
+            </variables></language><language name="fr_FR"><variables><systemDescription>Afficher et exécuter les raccourcis de votre bureau</systemDescription>
+            </variables></language><language name="hr_HR"><variables><systemDescription>Pogledajte i pokrenite prečace na radnoj površini</systemDescription>
+            </variables></language><language name="it_IT"><variables><systemDescription>Visualizza ed esegui i collegamenti presenti sul desktop</systemDescription>
+            </variables></language><language name="ja_JP"><variables><systemDescription>デスクトップショートカットの表示と実行</systemDescription>
+            </variables></language><language name="ko_KR"><variables><systemDescription>데스크톱 바로 가기 보기 및 실행</systemDescription>
+            </variables></language><language name="nl_NL"><variables><systemDescription>Uw bureaubladsnelkoppelingen weergeven en uitvoeren</systemDescription>
+            </variables></language><language name="pl_PL"><variables><systemDescription>Wyświetlanie i uruchamianie skrótów na pulpicie</systemDescription>
+            </variables></language><language name="pt_BR"><variables><systemDescription>Exibir e executar os atalhos da área de trabalho</systemDescription>
+            </variables></language><language name="pt_PT"><variables><systemDescription>Veja e execute seus atalhos de mesa</systemDescription>
+            </variables></language><language name="ro_RO"><variables><systemDescription>Vizualizați și rulați comenzile rapide de pe desktop</systemDescription>
+            </variables></language><language name="ru_RU"><variables><systemDescription>Просмотр и запуск ярлыков на рабочем столе</systemDescription>
+            </variables></language><language name="sr_RS"><variables><systemDescription>Погледајте и покрените пречице за радну површину</systemDescription>
+            </variables></language><language name="sv_SE"><variables><systemDescription>Visa och kör dina genvägar på skrivbordet</systemDescription>
+            </variables></language><language name="vi_VN"><variables><systemDescription>Xem và chạy các phím tắt trên màn hình Desktop</systemDescription>
+            </variables></language><language name="zh_CN"><variables><systemDescription>查看和运行桌面快捷方式</systemDescription>
+            </variables></language><language name="zh_TW"><variables><systemDescription>檢視並執行您的桌面捷徑</systemDescription>
+            </variables></language></theme>

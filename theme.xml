@@ -1,0 +1,217 @@
+<theme>
+  <formatVersion>6</formatVersion>
+  <view name="system">
+    <image name="psone_art_0" extra="true">
+      <pos>0.5 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/Systemlistbg.png</path>
+      <color>ffffff</color>
+      <zIndex>0</zIndex>
+    </image>
+    <image name="psone_art_1" extra="true">
+      <pos>0.5 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/systemselector.png</path>
+      <zIndex>1</zIndex>
+    </image>
+    <image name="psone_art_2" extra="true">
+      <pos>0.45 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/SysBluebar.png</path>
+      <color>ffffff</color>
+      <zIndex>2</zIndex>
+    </image>
+    <image name="psone_art_3" extra="true">
+      <pos>0.45 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/SysBluebarname.png</path>
+      <color>ffffff</color>
+      <zIndex>3</zIndex>
+    </image>
+    <carousel name="systemcarousel">
+      <type>vertical</type>
+      <pos>0.105 0.41</pos>
+      <size>0.24 0.17</size>
+      <logoSize>0.23 0.13</logoSize>
+      <logoScale>1</logoScale>
+      <maxLogoCount>1</maxLogoCount>
+      <color>00000000</color>
+      <zIndex>20</zIndex>
+    </carousel>
+    <image name="psone_hardware" extra="true">
+      <pos>0.716 0.45</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.29 0.32</maxSize>
+      <path>./systemimages/${system.theme}.webp</path>
+      <zIndex>10</zIndex>
+    </image>
+    <text name="logoText">
+      <fontPath>./core/fonts/PS.otf</fontPath>
+      <fontSize>0.038</fontSize>
+      <color>FFFFFFFF</color>
+      <forceUppercase>true</forceUppercase>
+      <alignment>center</alignment>
+    </text>
+    <text name="systemInfo">
+      <pos>0.075 0.587</pos>
+      <size>0.293 0.062</size>
+      <backgroundColor>00000000</backgroundColor>
+      <color>FFFFFFFF</color>
+      <fontPath>./core/fonts/Exo2-SemiBoldCondensed.otf</fontPath>
+      <fontSize>0.028</fontSize>
+      <alignment>center</alignment>
+      <zIndex>25</zIndex>
+    </text>
+    <helpsystem name="help">
+      <pos>0.012 0.955</pos>
+      <textColor>FFFFFFFF</textColor>
+      <iconColor>FFFFFFFF</iconColor>
+    </helpsystem>
+    <text name="system-description">
+      <pos>0.54 0.695</pos>
+      <size>0.35 0.21</size>
+      <text>${systemDescription}</text>
+      <alignment>left</alignment>
+      <fontPath>./core/fonts/Exo2-SemiBoldCondensed.otf</fontPath>
+      <fontSize>0.022</fontSize>
+      <lineSpacing>1.25</lineSpacing>
+      <color>FFFFFFFF</color>
+      <zIndex>25</zIndex>
+      <origin>0 0</origin>
+      <textStrokeColor>000000FF</textStrokeColor>
+      <textStrokeSize>1.5</textStrokeSize>
+      <autoScroll>false</autoScroll>
+      <autoScrollDelay>17000</autoScrollDelay>
+    </text>
+  </view>
+  <view name="grid">
+    <image name="psone_art_0" extra="true">
+      <pos>0.5 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/Gamelistbg.png</path>
+      <color>ffffff</color>
+      <zIndex>0</zIndex>
+    </image>
+    <image name="psone_art_1" extra="true">
+      <pos>0.5 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/gamesplash.png</path>
+      <zIndex>1</zIndex>
+    </image>
+    <image name="psone_art_2" extra="true">
+      <pos>0.5 0.5</pos>
+      <size>1 1</size>
+      <origin>0.5 0.5</origin>
+      <path>./ASSETS/Bluebar.png</path>
+      <color>ffffff</color>
+      <zIndex>2</zIndex>
+    </image>
+    <imagegrid name="gamegrid">
+      <pos>0.059 0.304</pos>
+      <size>0.45 0.49</size>
+      <autoLayout>8 5</autoLayout>
+      <autoLayoutSelectedZoom>1.05</autoLayoutSelectedZoom>
+      <margin>0.006 0.009</margin>
+      <imageSource>marquee</imageSource>
+      <scrollDirection>vertical</scrollDirection>
+      <zIndex>20</zIndex>
+    </imagegrid>
+    <gridtile name="default">
+      <backgroundImage>./ASSETS/selector.png</backgroundImage>
+    </gridtile>
+    <gridtile name="selected">
+      <backgroundImage>./ASSETS/selector2.png</backgroundImage>
+    </gridtile>
+    <image name="md_image">
+      <pos>0.76 0.458</pos>
+      <origin>0.5 0.5</origin>
+      <size>0.243 0.324</size>
+      <zIndex>10</zIndex>
+    </image>
+    <text name="md_name">
+      <pos>0.058 0.81</pos>
+      <size>0.447 0.073</size>
+      <alignment>center</alignment>
+      <fontPath>./core/fonts/PS.otf</fontPath>
+      <fontSize>0.033</fontSize>
+      <color>FFFFFFFF</color>
+      <zIndex>21</zIndex>
+      <forceUppercase>true</forceUppercase>
+    </text>
+    <text name="md_developer">
+      <size>0.336 0.05</size>
+      <fontPath>./core/fonts/Exo2-SemiBoldCondensed.otf</fontPath>
+      <fontSize>0.0235</fontSize>
+      <color>ffffff</color>
+      <pos>0.592 0.632</pos>
+      <alignment>center</alignment>
+      <zIndex>21</zIndex>
+      <forceUppercase>true</forceUppercase>
+    </text>
+    <text name="md_description">
+      <pos>0.592 0.7</pos>
+      <size>0.35 0.202</size>
+      <fontPath>./core/fonts/Exo2-SemiBoldCondensed.otf</fontPath>
+      <fontSize>0.0235</fontSize>
+      <color>ffffff</color>
+      <lineSpacing>1.14</lineSpacing>
+      <zIndex>21</zIndex>
+      <forceUppercase>true</forceUppercase>
+    </text>
+    <text name="psone_platform" extra="true">
+      <text>${system.name}</text>
+      <pos>0.624 0.123</pos>
+      <size>0.268 0.077</size>
+      <fontPath>./core/fonts/PS.otf</fontPath>
+      <fontSize>0.038</fontSize>
+      <color>FFFFFFFF</color>
+      <forceUppercase>true</forceUppercase>
+      <alignment>center</alignment>
+      <zIndex>21</zIndex>
+    </text>
+    <helpsystem name="help">
+      <pos>0.012 0.955</pos>
+      <textColor>FFFFFFFF</textColor>
+      <iconColor>FFFFFFFF</iconColor>
+    </helpsystem>
+    <image name="logo">
+      <visible>false</visible>
+    </image>
+    <text name="logoText">
+      <visible>false</visible>
+    </text>
+  </view>
+  <view name="all">
+    <sound name="systembrowse">
+      <path>./core/sounds/systembrowse.wav</path>
+    </sound>
+    <sound name="quicksysselect">
+      <path>./core/sounds/quicksysselect.wav</path>
+    </sound>
+    <sound name="select">
+      <path>./core/sounds/select.wav</path>
+    </sound>
+    <sound name="back">
+      <path>./core/sounds/back.wav</path>
+    </sound>
+    <sound name="scroll">
+      <path>./core/sounds/scroll.wav</path>
+    </sound>
+    <sound name="favorite">
+      <path>./core/sounds/favorite.wav</path>
+    </sound>
+    <sound name="launch">
+      <path>./core/sounds/launch.wav</path>
+    </sound>
+  </view>
+  <variables>
+    <systemDescription />
+  </variables>
+  <include optional="true">./metadata-global/${system.theme}.xml</include>
+</theme>
