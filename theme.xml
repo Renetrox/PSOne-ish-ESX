@@ -113,6 +113,7 @@
       <zIndex>2</zIndex>
     </image>
     <imagegrid name="gamegrid">
+      <showTitleWhenMissingArt>true</showTitleWhenMissingArt>
       <pos>0.059 0.304</pos>
       <size>0.45 0.49</size>
       <autoLayout>8 5</autoLayout>
