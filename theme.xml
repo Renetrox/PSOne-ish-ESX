@@ -167,6 +167,23 @@
       <zIndex>21</zIndex>
       <forceUppercase>true</forceUppercase>
     </text>
+    <image name="psone_gamepad" extra="true">
+      <path>./ASSETS/gamepad-counter.svg</path>
+      <pos>0.732 0.231</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.016 0.017</maxSize>
+      <zIndex>22</zIndex>
+    </image>
+    <text name="md_gamecounter">
+      <pos>0.744 0.231</pos>
+      <origin>0 0.5</origin>
+      <size>0.10 0.032</size>
+      <fontPath>./core/fonts/PS.otf</fontPath>
+      <fontSize>0.023</fontSize>
+      <color>FFFFFFFF</color>
+      <alignment>left</alignment>
+      <zIndex>22</zIndex>
+    </text>
     <text name="psone_platform" extra="true">
       <text>${system.name}</text>
       <pos>0.624 0.123</pos>
