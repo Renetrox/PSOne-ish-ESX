@@ -174,7 +174,8 @@
       <maxSize>0.016 0.017</maxSize>
       <zIndex>22</zIndex>
     </image>
-    <text name="md_gamecounter">
+    <text name="psone_game_count" extra="true">
+      <text>${system.gameCount}</text>
       <pos>0.744 0.231</pos>
       <origin>0 0.5</origin>
       <size>0.10 0.032</size>
